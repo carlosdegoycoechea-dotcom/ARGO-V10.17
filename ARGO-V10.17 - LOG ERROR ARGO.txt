@@ -1,0 +1,103 @@
+api.ts:152 WebSocket connection to 'ws://localhost:8000/ws/chat?project_id=(response)%20=%3E%20{%20%20%20%20%20%20%20%20%20%20const%20aiMsg%20=%20{%20%20%20%20%20%20%20%20%20%20%20%20id:%20Date.now().toString(),%20%20%20%20%20%20%20%20%20%20%20%20role:%20%22assistant%22,%20%20%20%20%20%20%20%20%20%20%20%20content:%20response.message,%20%20%20%20%20%20%20%20%20%20%20%20timestamp:%20response.timestamp,%20%20%20%20%20%20%20%20%20%20%20%20sources:%20response.sources,%20%20%20%20%20%20%20%20%20%20%20%20confidence:%20response.confidence%20%20%20%20%20%20%20%20%20%20};%20%20%20%20%20%20%20%20%20%20setMessages((prev)%20=%3E%20[...prev,%20aiMsg]);%20%20%20%20%20%20%20%20%20%20setIsLoading(false);%20%20%20%20%20%20%20%20}' failed: 
+createWebSocket @ api.ts:152
+browser-integration.js:2 port disconnected from addon code: 4745c9e8-ca79-48dd-affb-d7d266e8fa72
+(anonymous) @ browser-integration.js:2
+:8000/api/documents/upload:1  Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+:8000/api/documents/upload:1  Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+:8000/api/analytics:1  Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+:8000/api/analytics:1  Failed to load resource: the server responded with a status of 500 (Internal Server Error)
+
+------------------------------------------------
+------------------------------------------------
+
+←[32mINFO←[0m:     Will watch for changes in these directories: ['C:\\Users\\crdegoycoechea\\ARGO']
+←[32mINFO←[0m:     Uvicorn running on ←[1mhttp://0.0.0.0:8000←[0m (Press CTRL+C to quit)
+←[32mINFO←[0m:     Started reloader process [←[36m←[1m27988←[0m] using ←[36m←[1mWatchFiles←[0m
+2025-11-28 20:10:22 - IntelligencePipeline - WARNING - ⚠️ Intelligence plugins not available (No module named 'plugins.intelligence'). Pipeline will run in NO-OP mode.
+←[32mINFO←[0m:     Started server process [←[36m9992←[0m]
+←[32mINFO←[0m:     Waiting for application startup.
+2025-11-28 20:10:22 - Bootstrap - INFO - Logging initialized successfully
+2025-11-28 20:10:22 - Bootstrap - INFO - Initializing Unified Database
+2025-11-28 20:10:22 - Database - INFO - Database initialized: C:\Users\crdegoycoechea\ARGO\data\argo_unified.db
+2025-11-28 20:10:22 - Bootstrap - INFO - Unified Database initialized successfully
+2025-11-28 20:10:22 - Bootstrap - INFO - Initializing Model Router
+2025-11-28 20:10:22 - LLMProvider - INFO - ✅ OpenAI provider initialized
+2025-11-28 20:10:22 - LLMProvider - INFO - ✅ Anthropic provider initialized
+2025-11-28 20:10:22 - ModelRouter - INFO - ModelRouter inicializado - Providers: ['openai', 'anthropic'], Budget: $0/month
+2025-11-28 20:10:22 - Bootstrap - INFO - Model Router initialized successfully
+2025-11-28 20:10:22 - Bootstrap - INFO - Initializing Library Manager
+2025-11-28 20:10:22 - LibraryManager - INFO - LibraryManager inicializado - Path: C:\Users\crdegoycoechea\ARGO\data\library
+2025-11-28 20:10:33 - GoogleDriveSync - WARNING - No LIBRARY_DRIVE_FOLDER_ID configured
+2025-11-28 20:10:33 - GoogleDriveSync - INFO - Google Drive sync not configured
+2025-11-28 20:10:33 - Bootstrap - INFO - Google Drive sync not available
+2025-11-28 20:10:33 - Bootstrap - INFO - Library Manager initialized successfully
+2025-11-28 20:10:33 - Bootstrap - INFO - Initializing Project: DEFAULT_PROJECT
+2025-11-28 20:10:33 - Bootstrap - INFO - Active project: DEFAULT_PROJECT (standard)
+2025-11-28 20:10:33 - Bootstrap - INFO - Initializing Project Components
+Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-28 20:11:19 - RAGEngine - INFO - Unified RAG Engine initialized for project: DEFAULT_PROJECT
+2025-11-28 20:11:19 - Bootstrap - INFO - Project Components initialized successfully
+2025-11-28 20:11:19 - Bootstrap - INFO - Initializing Plugin System
+2025-11-28 20:11:19 - Bootstrap - INFO - Loading plugins from: C:\Users\crdegoycoechea\ARGO\plugins
+No plugin class found in excel_plugin.py
+No plugin class found in ocr_plugin.py
+2025-11-28 20:11:29 - Bootstrap - INFO - No plugins loaded
+2025-11-28 20:11:29 - Bootstrap - INFO - Plugin System initialized successfully
+2025-11-28 20:11:29 - Bootstrap - INFO - Initializing Monitoring
+2025-11-28 20:11:29 - Bootstrap - WARNING - Watchers module not found, monitoring disabled
+2025-11-28 20:11:29 - Bootstrap - INFO - Monitoring initialized successfully
+2025-11-28 20:11:29 - Bootstrap - INFO - ======================================================================
+2025-11-28 20:11:29 - Bootstrap - INFO - ARGO initialized successfully in 66.78s
+2025-11-28 20:11:29 - Bootstrap - INFO - ======================================================================
+2025-11-28 20:11:29 - FastAPI - INFO - ✅ ARGO Backend initialized successfully
+2025-11-28 20:11:29 - FastAPI - INFO - ✅ RAG Engine: Ready
+2025-11-28 20:11:29 - FastAPI - INFO - ✅ Model Router: Ready
+2025-11-28 20:11:29 - FastAPI - INFO - ✅ Database: Ready
+INFO:     Application startup complete.
+INFO:     127.0.0.1:62139 - "GET /api/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62140 - "OPTIONS /api/documents/upload HTTP/1.1" 200 OK
+Skipping data after last boundary
+2025-11-28 20:12:13 - FastAPI - INFO - Processing upload: CoPlan-r01 (2).xlsx
+2025-11-28 20:12:21 - extractors - INFO - Created 449 chunks from CoPlan-r01 (2).xlsx (357978 chars)
+2025-11-28 20:12:21 - FastAPI - ERROR - Upload failed: 'UnifiedDatabase' object has no attribute 'add_file'
+Traceback (most recent call last):
+  File "C:\Users\crdegoycoechea\ARGO\backend\main.py", line 536, in upload_document
+    unified_db.add_file(
+    ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'UnifiedDatabase' object has no attribute 'add_file'
+INFO:     127.0.0.1:62140 - "POST /api/documents/upload HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:62156 - "GET /api/documents HTTP/1.1" 200 OK
+Skipping data after last boundary
+2025-11-28 20:12:22 - FastAPI - INFO - Processing upload: CoPlan-r01 (2).xlsx
+2025-11-28 20:12:23 - extractors - INFO - Created 449 chunks from CoPlan-r01 (2).xlsx (357978 chars)
+2025-11-28 20:12:23 - FastAPI - ERROR - Upload failed: 'UnifiedDatabase' object has no attribute 'add_file'
+Traceback (most recent call last):
+  File "C:\Users\crdegoycoechea\ARGO\backend\main.py", line 536, in upload_document
+    unified_db.add_file(
+    ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'UnifiedDatabase' object has no attribute 'add_file'
+INFO:     127.0.0.1:62156 - "POST /api/documents/upload HTTP/1.1" 500 Internal Server Error
+2025-11-28 20:12:24 - FastAPI - ERROR - Analytics failed: 'UnifiedDatabase' object has no attribute 'get_project_cost_distribution'
+INFO:     127.0.0.1:62156 - "GET /api/analytics HTTP/1.1" 500 Internal Server Error
+2025-11-28 20:12:25 - FastAPI - ERROR - Analytics failed: 'UnifiedDatabase' object has no attribute 'get_project_cost_distribution'
+INFO:     127.0.0.1:62156 - "GET /api/analytics HTTP/1.1" 500 Internal Server Error
+INFO:     ('127.0.0.1', 62172) - "WebSocket /ws/chat?project_id=(response)%20=%3E%20{%20%20%20%20%20%20%20%20%20%20const%20aiMsg%20=%20{%20%20%20%20%20%20%20%20%20%20%20%20id:%20Date.now().toString(),%20%20%20%20%20%20%20%20%20%20%20%20role:%20%22assistant%22,%20%20%20%20%20%20%20%20%20%20%20%20content:%20response.message,%20%20%20%20%20%20%20%20%20%20%20%20timestamp:%20response.timestamp,%20%20%20%20%20%20%20%20%20%20%20%20sources:%20response.sources,%20%20%20%20%20%20%20%20%20%20%20%20confidence:%20response.confidence%20%20%20%20%20%20%20%20%20%20};%20%20%20%20%20%20%20%20%20%20setMessages((prev)%20=%3E%20[...prev,%20aiMsg]);%20%20%20%20%20%20%20%20%20%20setIsLoading(false);%20%20%20%20%20%20%20%20}" [accepted]
+2025-11-28 20:12:37 - FastAPI - INFO - WebSocket connected. Active connections: 1
+INFO:     connection open
+2025-11-28 20:12:42 - FastAPI - INFO - WebSocket message received: hola...
+2025-11-28 20:12:42 - ModelRouter - WARNING - Task type desconocido: summary, usando 'chat'
+2025-11-28 20:12:42 - LLMProvider - INFO - Cliente OpenAI inicializado
+2025-11-28 20:12:47 - ModelRouter - WARNING - No pricing data for openai/gpt-4o-mini
+Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+2025-11-28 20:12:50 - ModelRouter - WARNING - Task type desconocido: chat, usando 'chat'
+2025-11-28 20:12:53 - ModelRouter - WARNING - No pricing data for openai/gpt-4o-mini
+2025-11-28 20:12:53 - FastAPI - INFO - ✅ WebSocket response sent
+INFO:     127.0.0.1:62221 - "GET /api/documents/upload HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62221 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62226 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62226 - "GET / HTTP/1.1" 404 Not Found
+
